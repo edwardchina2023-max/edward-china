@@ -7,6 +7,19 @@
 - **viewport:** desktop 1440 × 1200; mobile 390 × 1000
 - **state:** homepage at initial scroll position; notes page at the default “精选” filter
 
+## 2026-06-21 visual refinement and content check
+
+- **updated desktop review:** `/private/tmp/edward-courses-full.png` and `/private/tmp/edward-journeys-full.png`
+- **updated mobile review:** `/private/tmp/edward-journeys-mobile.png` (390px wide)
+- **scope:** standardized media framing, selected teacher portraits, journey imagery, and the Life Philosophy class section.
+
+### Verification
+
+- All nine public pages were checked at desktop and mobile widths: no horizontal overflow and no broken images.
+- Editorial cards resolve to a consistent 4:3 media frame; feature and hero images use a consistent cover crop rather than relying on each source image's natural dimensions.
+- The new course portraits and teacher descriptions are paired from the supplied `思想食堂讲师介绍.pptx`; the Life Philosophy class image and journey hero are selected from the supplied journey materials.
+- The paper / ink / pine system and Songti display hierarchy remain the visual through-line. The added teacher section uses restrained borders, real portraits, and a sober information hierarchy.
+
 ## Findings
 
 No actionable P0, P1, or P2 findings remain.
